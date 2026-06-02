@@ -11,7 +11,7 @@ const PortfolioShowcase = () => {
   const fetchProjects = async () => {
     setLoading(true);
     try {
-      const response = await fetch('http://localhost:5000/api/public/portfolio');
+      const response = await fetch('${import.meta.env.VITE_API_URL}/api/public/portfolio');
       const data = await response.json();
       console.log('البيانات المستلمة:', data);
       
